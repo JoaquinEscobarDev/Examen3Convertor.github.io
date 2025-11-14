@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Conversor de Monedas</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+  <header class="header">
+    <h1>Conversor de Monedas CLP</h1>
+  </header>
+
+  <main class="container fade-in">
+
+    <section class="card">
+      <h2>Conversión rápida</h2>
+
+      <div class="field">
+        <label>Monto en CLP</label>
+        <input type="number" id="monto" placeholder="Ej: 10000" />
+      </div>
+
+      <div class="field">
+        <label>Moneda a convertir</label>
+        <select id="moneda"></select>
+      </div>
+
+      <button id="btn-convertir" class="btn-glow">
+        Convertir
+      </button>
+
+      <p id="resultado" class="resultado"></p>
+      <p id="error" class="error"></p>
+    </section>
+
+    <section class="card slide-up">
+      <h2>Historial últimos 10 días</h2>
+      <canvas id="grafico"></canvas>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <p>Desarrollado por Joaquín Escobar</p>
+  </footer>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>

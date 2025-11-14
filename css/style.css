@@ -1,0 +1,206 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* BACKGROUND */
+body {
+  font-family: "Inter", system-ui;
+  background: linear-gradient(135deg, #0d1125, #1d2240, #090e1f);
+  background-size: 400% 400%;
+  animation: bgMove 12s ease infinite;
+  min-height: 100vh;
+  color: #fff;
+}
+
+/* Background animation */
+@keyframes bgMove {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* HEADER */
+.header {
+  text-align: center;
+  padding: 20px;
+  animation: fadeDown 1s ease forwards;
+}
+
+.logo {
+  width: 70px;
+  filter: drop-shadow(0 0 8px #4cc9f0);
+  transition: transform 0.3s ease;
+}
+
+.logo:hover {
+  transform: scale(1.1) rotate(5deg);
+}
+
+.header h1 {
+  font-size: 1.8rem;
+  margin-top: 10px;
+  font-weight: 600;
+}
+
+/* MAIN CONTAINER */
+.container {
+  max-width: 780px;
+  margin: auto;
+  padding: 20px;
+}
+
+/* CARD */
+.card {
+  background: rgba(255, 255, 255, 0.06);
+  backdrop-filter: blur(12px);
+  border-radius: 18px;
+  padding: 20px;
+  margin-bottom: 25px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 8px 25px rgba(0,0,0,0.4);
+  animation: fadeUp 0.8s ease forwards;
+}
+
+.card h2 {
+  margin-bottom: 12px;
+  font-weight: 500;
+}
+
+/* FIELD */
+.field {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 15px;
+  gap: 5px;
+}
+
+input,
+select {
+  padding: 12px;
+  background: rgba(0,0,0,0.4);
+  color: #fff;
+  border-radius: 10px;
+  border: 1px solid rgba(255,255,255,0.2);
+  transition: border 0.3s ease, background 0.3s ease;
+}
+
+input:focus, select:focus {
+  border-color: #4cc9f0;
+  background: rgba(255,255,255,0.15);
+  outline: none;
+}
+
+/* BUTTON */
+.btn-glow {
+  padding: 12px;
+  width: 100%;
+  border-radius: 50px;
+  border: none;
+  font-size: 1rem;
+  font-weight: bold;
+  background: linear-gradient(135deg,#4cc9f0,#4361ee);
+  cursor: pointer;
+  color: #fff;
+  box-shadow: 0 0 15px #4361ee;
+  transition: transform 0.2s ease, box-shadow 0.3s ease;
+}
+
+.btn-glow:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 0 25px #4cc9f0;
+}
+
+.btn-glow:active {
+  transform: scale(0.98);
+}
+
+/* RESULTS */
+.resultado {
+  margin-top: 15px;
+  font-size: 1.1rem;
+  color: #a3ffcb;
+}
+
+.error {
+  margin-top: 10px;
+  font-size: 0.95rem;
+  color: #ff9e9e;
+}
+
+/* FOOTER */
+.footer {
+  text-align: center;
+  padding: 20px;
+  font-size: 0.85rem;
+  opacity: 0.7;
+}
+
+/* ANIMATIONS */
+.fade-in {
+  animation: fadeIn 1s ease forwards;
+}
+
+.slide-up {
+  animation: slideUp 1s ease forwards;
+}
+
+@keyframes fadeDown {
+  from {opacity:0; transform: translateY(-20px);}
+  to {opacity:1; transform: translateY(0);}
+}
+
+@keyframes fadeUp {
+  from {opacity:0; transform: translateY(20px);}
+  to {opacity:1; transform: translateY(0);}
+}
+
+@keyframes slideUp {
+  from {opacity:0; transform: translateY(30px);}
+  to {opacity:1; transform: translateY(0);}
+}
+
+@keyframes fadeIn {
+  from {opacity:0;}
+  to {opacity:1;}
+}
+
+select {
+  background-color: rgba(0,0,0,0.5) !important;
+  color: #fff !important;
+}
+
+select option {
+  background-color: #111827 !important;
+  color: #fff !important;
+  padding: 12px;
+}
+
+
+/* ------------------------------------------- */
+/*                  RESPONSIVE                 */
+/* ------------------------------------------- */
+@media (max-width: 350px) {
+  .header h1 {
+    font-size: 1.3rem;
+  }
+
+  .card h2 {
+    font-size: 1rem;
+  }
+
+  .logo {
+    width: 55px;
+  }
+
+  input,
+  select {
+    font-size: 0.85rem;
+  }
+
+  .container {
+    padding: 10px;
+  }
+}
